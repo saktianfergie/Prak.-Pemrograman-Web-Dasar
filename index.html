@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WanderNusa – Travel Agency</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts: Playfair Display + DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===========================
+       HEADER & NAVIGASI
+  ============================ -->
+  <header class="site-header">
+    <div class="header-inner">
+      <!-- Logo -->
+      <div class="logo">
+        <span class="logo-icon">✦</span>
+        <span class="logo-text">CabsYub</span>
+      </div>
+
+      <!-- Navigasi utama -->
+      <nav class="main-nav" id="mainNav">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#layanan" class="nav-link">Layanan</a>
+        <a href="#booking" class="nav-link">Booking</a>
+        <a href="#kontak" class="nav-link">Kontak</a>
+      </nav>
+
+      <!-- Tombol hamburger untuk mobile -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===========================
+       KONTEN UTAMA
+  ============================ -->
+  <main>
+
+    <!-- SECTION 1: Hero -->
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <div class="hero-blob blob-1"></div>
+        <div class="hero-blob blob-2"></div>
+      </div>
+      <div class="hero-content">
+        <p class="hero-eyebrow">✦ Jelajahi Nusantara Bersama Kami</p>
+        <h1 class="hero-title">Petualangan<br /><em>Impianmu</em><br />Dimulai Di Sini</h1>
+        <p class="hero-desc">
+          WanderNusa menghadirkan paket wisata terbaik ke destinasi eksotis Indonesia — dari sabang sampai merauke, dari puncak hingga dasar laut.
+        </p>
+        <div class="hero-cta">
+          <a href="#layanan" class="btn btn-primary">Lihat Paket</a>
+          <a href="#booking" class="btn btn-outline">Pesan Sekarang</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><span class="stat-num">12K+</span><span class="stat-label">Wisatawan Puas</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num">150+</span><span class="stat-label">Destinasi</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num">8 Thn</span><span class="stat-label">Pengalaman</span></div>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="hero-card-float">
+          <span class="card-float-icon">🌴</span>
+          <div>
+            <strong>Bali Dreamy</strong>
+            <span>⭐ 4.9 · 3D2N</span>
+          </div>
+        </div>
+        <div class="hero-img-placeholder">
+          <div class="island-illustration">
+            <div class="sun"></div>
+            <div class="mountain mountain-1"></div>
+            <div class="mountain mountain-2"></div>
+            <div class="sea"></div>
+            <div class="palm palm-1">🌴</div>
+            <div class="palm palm-2">🌴</div>
+            <div class="boat">⛵</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: Layanan / Kartu Produk -->
+    <section class="layanan" id="layanan">
+      <div class="section-header">
+        <p class="section-eyebrow">✦ Pilihan Paket</p>
+        <h2 class="section-title">Layanan Unggulan Kami</h2>
+        <p class="section-desc">Nikmati pengalaman wisata tak terlupakan dengan paket yang dirancang khusus untuk Anda.</p>
+      </div>
+
+      <!-- Kartu statis (minimal 3 kartu dari HTML) -->
+      <div class="cards-grid" id="staticCards">
+        <article class="card card--featured">
+          <div class="card-badge">🔥 Terlaris</div>
+          <div class="card-img" style="background: linear-gradient(135deg, #FF6B6B, #FFE66D);">
+            <span class="card-emoji">🏝️</span>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Pantai</span>
+            <h3 class="card-title">Bali Ultimate Experience</h3>
+            <p class="card-desc">Nikmati keindahan pulau dewata dengan aktivitas snorkeling, kunjungan pura, dan sunset dinner.</p>
+            <div class="card-footer">
+              <div class="card-price"><span>Rp</span> 3.500.000<small>/pax</small></div>
+              <div class="card-rating">⭐ 4.9</div>
+            </div>
+            <a href="#booking" class="btn btn-primary btn-sm">Pesan</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img" style="background: linear-gradient(135deg, #4FACFE, #00F2FE);">
+            <span class="card-emoji">🌋</span>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Petualangan</span>
+            <h3 class="card-title">Bromo Tengger Semeru</h3>
+            <p class="card-desc">Pendakian sunrise Gunung Bromo dan Semeru ditemani pemandu profesional berpengalaman.</p>
+            <div class="card-footer">
+              <div class="card-price"><span>Rp</span> 2.800.000<small>/pax</small></div>
+              <div class="card-rating">⭐ 4.8</div>
+            </div>
+            <a href="#booking" class="btn btn-primary btn-sm">Pesan</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img" style="background: linear-gradient(135deg, #43E97B, #38F9D7);">
+            <span class="card-emoji">🤿</span>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Bahari</span>
+            <h3 class="card-title">Raja Ampat Diving</h3>
+            <p class="card-desc">Selami kedalaman surga bawah laut Raja Ampat dengan pemandu selam bersertifikat PADI.</p>
+            <div class="card-footer">
+              <div class="card-price"><span>Rp</span> 5.200.000<small>/pax</small></div>
+              <div class="card-rating">⭐ 5.0</div>
+            </div>
+            <a href="#booking" class="btn btn-primary btn-sm">Pesan</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 3: Daftar Dinamis (DOM Manipulation) -->
+    <section class="dinamis" id="dinamis">
+      <div class="section-header">
+        <p class="section-eyebrow">✦ Kelola Paket</p>
+        <h2 class="section-title">Daftar Paket Wisata</h2>
+        <p class="section-desc">Data paket dikelola secara dinamis — tambah atau hapus tanpa reload halaman.</p>
+      </div>
+
+      <!-- Form tambah item baru -->
+      <div class="add-item-form">
+        <h3>Tambah Paket Baru</h3>
+        <div class="add-form-row">
+          <input type="text" id="newNama" placeholder="Nama Paket" class="input-field" />
+          <input type="text" id="newLokasi" placeholder="Lokasi" class="input-field" />
+          <input type="text" id="newHarga" placeholder="Harga (cth: 2.500.000)" class="input-field" />
+          <input type="text" id="newDurasi" placeholder="Durasi (cth: 3D2N)" class="input-field" />
+          <button class="btn btn-primary" onclick="tambahPaket()">+ Tambah</button>
+        </div>
+        <p class="add-error" id="addError"></p>
+      </div>
+
+      <!-- Daftar paket (dirender oleh JS) -->
+      <div class="paket-list" id="paketList">
+        <!-- Diisi oleh JavaScript -->
+      </div>
+    </section>
+
+    <!-- SECTION 4: Form Booking -->
+    <section class="booking" id="booking">
+      <div class="booking-inner">
+        <div class="booking-info">
+          <p class="section-eyebrow">✦ Reservasi</p>
+          <h2 class="section-title">Pesan Paket<br />Wisatamu</h2>
+          <p>Isi formulir di samping dan tim kami akan menghubungi Anda dalam 1×24 jam untuk konfirmasi.</p>
+          <ul class="booking-perks">
+            <li>✔ Tanpa biaya pendaftaran</li>
+            <li>✔ Pembatalan gratis 7 hari sebelum keberangkatan</li>
+            <li>✔ Asuransi perjalanan termasuk</li>
+            <li>✔ Pemandu wisata profesional</li>
+          </ul>
+        </div>
+
+        <!-- Form Pemesanan -->
+        <form class="booking-form" id="bookingForm" novalidate>
+          <h3>Form Pemesanan Paket Wisata</h3>
+
+          <!-- Nama Lengkap (type="text") -->
+          <div class="form-group">
+            <label for="nama">Nama Lengkap <span class="req">*</span></label>
+            <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap Anda" required />
+            <span class="error-msg" id="namaError"></span>
+          </div>
+
+          <!-- Email (type="email") -->
+          <div class="form-group">
+            <label for="email">Email <span class="req">*</span></label>
+            <input type="email" id="email" name="email" placeholder="contoh@email.com" required />
+            <span class="error-msg" id="emailError"></span>
+          </div>
+
+          <!-- Nomor Telepon (type="number") -->
+          <div class="form-group">
+            <label for="telepon">Nomor Telepon <span class="req">*</span></label>
+            <input type="number" id="telepon" name="telepon" placeholder="08xxxxxxxxxx" required min="1" />
+            <span class="error-msg" id="teleponError"></span>
+          </div>
+
+          <!-- Jumlah Peserta (type="number") -->
+          <div class="form-group">
+            <label for="peserta">Jumlah Peserta <span class="req">*</span></label>
+            <input type="number" id="peserta" name="peserta" placeholder="Minimal 1 orang" required min="1" max="50" />
+            <span class="error-msg" id="pesertaError"></span>
+          </div>
+
+          <!-- Pilih Paket (select) -->
+          <div class="form-group">
+            <label for="paket">Pilih Paket <span class="req">*</span></label>
+            <select id="paket" name="paket" required>
+              <option value="">-- Pilih Paket Wisata --</option>
+              <option value="bali">Bali Ultimate Experience – Rp 3.500.000</option>
+              <option value="bromo">Bromo Tengger Semeru – Rp 2.800.000</option>
+              <option value="raja-ampat">Raja Ampat Diving – Rp 5.200.000</option>
+              <option value="lombok">Lombok & Gili Islands – Rp 3.100.000</option>
+              <option value="labuan-bajo">Labuan Bajo & Komodo – Rp 4.500.000</option>
+            </select>
+            <span class="error-msg" id="paketError"></span>
+          </div>
+
+          <!-- Tanggal Keberangkatan (type="date") -->
+          <div class="form-group">
+            <label for="tanggal">Tanggal Keberangkatan <span class="req">*</span></label>
+            <input type="date" id="tanggal" name="tanggal" required />
+            <span class="error-msg" id="tanggalError"></span>
+          </div>
+
+          <!-- Tipe Kamar (radio) -->
+          <div class="form-group">
+            <label>Tipe Kamar <span class="req">*</span></label>
+            <div class="radio-group">
+              <label class="radio-label">
+                <input type="radio" name="kamar" value="standard" required /> Standard
+              </label>
+              <label class="radio-label">
+                <input type="radio" name="kamar" value="deluxe" /> Deluxe
+              </label>
+              <label class="radio-label">
+                <input type="radio" name="kamar" value="suite" /> Suite
+              </label>
+            </div>
+            <span class="error-msg" id="kamarError"></span>
+          </div>
+
+          <!-- Layanan Tambahan (checkbox) -->
+          <div class="form-group">
+            <label>Layanan Tambahan</label>
+            <div class="checkbox-group">
+              <label class="checkbox-label"><input type="checkbox" name="extras" value="foto" /> Fotografer Profesional</label>
+              <label class="checkbox-label"><input type="checkbox" name="extras" value="transport" /> Antar-Jemput Bandara</label>
+              <label class="checkbox-label"><input type="checkbox" name="extras" value="asuransi" /> Asuransi Premium</label>
+              <label class="checkbox-label"><input type="checkbox" name="extras" value="guide" /> Private Guide</label>
+            </div>
+          </div>
+
+          <!-- Catatan (textarea) -->
+          <div class="form-group">
+            <label for="catatan">Catatan / Permintaan Khusus</label>
+            <textarea id="catatan" name="catatan" rows="3" placeholder="Misalnya: alergi makanan, kebutuhan khusus, dll."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">🚀 Kirim Pemesanan</button>
+
+          <!-- Pesan sukses -->
+          <div class="success-msg" id="successMsg">
+            ✅ Pemesanan berhasil! Tim kami akan menghubungi Anda segera.
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===========================
+       FOOTER
+  ============================ -->
+  <footer class="site-footer" id="kontak">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo">
+          <span class="logo-icon">✦</span>
+          <span class="logo-text">WanderNusa</span>
+        </div>
+        <p>Menjelajahi keindahan Indonesia dengan pengalaman yang tak terlupakan sejak 2016.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navigasi</h4>
+        <a href="#home">Home</a>
+        <a href="#layanan">Layanan</a>
+        <a href="#booking">Booking</a>
+        <a href="#kontak">Kontak</a>
+      </div>
+      <div class="footer-contact">
+        <h4>Hubungi Kami</h4>
+        <p>📍 Jl. Bakaranbatu No. 17, Lubuk Pakam, Sumatera Utara</p>
+        <p>📞 +62 812-3456-7890</p>
+        <p>✉️ hello@cabsyuk.id</p>
+      </div>
+      <div class="footer-social">
+        <h4>Ikuti Kami</h4>
+        <div class="social-links">
+          <a href="#" class="social-btn">📸 Instagram</a>
+          <a href="#" class="social-btn">🐦 Twitter / X</a>
+          <a href="#" class="social-btn">📘 Facebook</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 WanderNusa Travel Agency. Dibuat dengan ❤️ untuk para pejalan nusantara.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
